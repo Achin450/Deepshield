@@ -1,0 +1,24 @@
+# FastAPI server
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+
+# Deep learning
+torch>=2.2.0
+torchvision>=0.17.0
+
+# EfficientNet backbone
+timm>=0.9.16
+
+# HuggingFace (fallback deepfake model)
+transformers>=4.40.0
+huggingface-hub>=0.22.0
+
+# Face detection
+facenet-pytorch>=2.5.3
+
+# Image processing
+Pillow>=10.3.0
+opencv-python>=4.9.0.80
+numpy>=1.26.0
+scikit-image>=0.22.0
